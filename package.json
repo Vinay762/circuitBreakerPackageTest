@@ -1,0 +1,19 @@
+{
+  "name": "testingcircuitbreaker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:services": "node server/startServices.js",
+    "demo": "node demo/runBreakerDemo.js",
+    "test": "npm run demo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "steady-circuit-breaker": "^1.0.0"
+  }
+}
